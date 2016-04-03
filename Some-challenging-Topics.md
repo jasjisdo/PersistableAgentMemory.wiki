@@ -1,0 +1,1 @@
+# Persistence definition of agent memory
