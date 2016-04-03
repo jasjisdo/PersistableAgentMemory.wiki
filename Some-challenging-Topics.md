@@ -9,3 +9,8 @@ I collect a few ways how to do this:
   - No extra class is needed.
 - Downsides of way 1:
   - Not very intuitive (compared with annotations)
+
+- Benefits of way 2:
+  - I can use annotations in _PersistableMemory_.
+- Downsides of way 2:
+  - converter maybe cause performance issues.
