@@ -8,4 +8,4 @@ I collect a few ways how to do this:
 - Benefits of way 1:
   - No extra class is needed.
 - Downsides of way 1:
-  - Not very intuitive.
+  - Not very intuitive (compared with annotations)
