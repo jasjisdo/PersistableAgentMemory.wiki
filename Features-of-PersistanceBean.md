@@ -16,7 +16,7 @@ The scope of this methods is AGENT
 
 ## MEMORY_SAVE
 
-Complete save the current agent memory (with all containing ifacts) in the 
+Complete save of the current agent memory (with all containing ifacts) in the 
 persistence unit.
 
 ## MEMORY_MERGE?
