@@ -5,6 +5,7 @@ The scope of this methods is AGENT
 * MEMORY_SAVE
 * MEMORY_MERGE?
 * MEMORY_RESTORE
+* MEMORY_RESTORE_MERGE?
 * MEMORY_FIND
 * IFACT_SAVE
 * IFACT_MERGE
@@ -22,6 +23,10 @@ Save the complete current agent memory (with all containing ifacts) in the persi
 Merge the current agent memory with a saved agent memory 
 
 ## MEMORY_RESTORE
+
+Restore a saved agent memory. Current agent memory will be deleted.
+
+## MEMORY_RESTORE_MERGE?
 
 ## MEMORY_FIND
 
