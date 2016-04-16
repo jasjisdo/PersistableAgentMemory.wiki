@@ -1,6 +1,6 @@
 # Actions
 
-This is a overview of agent actions which the agent persistance bean will provide.
+This is a overview of agent actions which the agent persistence bean will provide.
 
 The scope of this methods is AGENT
 
