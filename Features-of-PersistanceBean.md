@@ -1,5 +1,9 @@
 # Actions
+
+The scope of this methods is AGENT
+
 * MEMORY_SAVE
+* MEMORY_MERGE?
 * MEMORY_RESTORE
 * MEMORY_FIND
 * IFACT_SAVE
@@ -11,7 +15,11 @@
 
 ## MEMORY_SAVE
 
-Save the complete agent memory (with all containing ifacts) in the persistence unit. The scope of this method is AGENT.
+Save the complete current agent memory (with all containing ifacts) in the persistence unit.
+
+## MEMORY_MERGE?
+
+Merge the current agent memory with a saved agent memory 
 
 ## MEMORY_RESTORE
 
